@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer Rounded Grid Shield Frame -->
+    <path
+        android:pathData="M 30,20 L 170,20 A 24,24 0 0 1 194,44 L 194,156 A 24,24 0 0 1 170,180 L 30,180 A 24,24 0 0 1 6,156 L 6,44 A 24,24 0 0 1 30,20 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="6"
+                android:startY="20"
+                android:endX="194"
+                android:endY="180"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1E293B" />
+                <item android:offset="0.5" android:color="#0F172A" />
+                <item android:offset="1.0" android:color="#020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Outer Border -->
+    <path
+        android:pathData="M 30,20 L 170,20 A 24,24 0 0 1 194,44 L 194,156 A 24,24 0 0 1 170,180 L 30,180 A 24,24 0 0 1 6,156 L 6,44 A 24,24 0 0 1 30,20 Z"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.5" android:color="#818CF8" />
+                <item android:offset="1.0" android:color="#C084FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Inner Grid Lines -->
+    <path
+        android:pathData="M 36,68 L 164,68 M 36,100 L 164,100 M 36,132 L 164,132 M 68,36 L 68,164 M 100,36 L 100,164 M 132,36 L 132,164"
+        android:strokeColor="#1E3A5F"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.6"
+        android:fillColor="#00000000" />
+
+    <!-- Corner Grid Matrix Nodes -->
+    <path
+        android:pathData="M 68,68 A 3,3 0 1 1 68,62 A 3,3 0 1 1 68,68 Z M 132,68 A 3,3 0 1 1 132,62 A 3,3 0 1 1 132,68 Z M 68,132 A 3,3 0 1 1 68,126 A 3,3 0 1 1 68,132 Z M 132,132 A 3,3 0 1 1 132,126 A 3,3 0 1 1 132,132 Z"
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.5" />
+
+    <!-- ARROW 1: Electric Cyan Escape Arrow (Curved L-shape from bottom-left to top-right exit) -->
+    <path
+        android:pathData="M 52,148 L 52,100 L 140,100 L 140,54"
+        android:strokeWidth="11"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="52"
+                android:startY="148"
+                android:endX="140"
+                android:endY="54"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0284C7" />
+                <item android:offset="1.0" android:color="#38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Arrow 1 Head (Facing Up) -->
+    <path
+        android:pathData="M 140,36 L 122,58 L 158,58 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- ARROW 2: Radiant Amber Arrow (Horizontal Dash escaping to the right) -->
+    <path
+        android:pathData="M 52,68 L 112,68 L 112,132 L 156,132"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="52"
+                android:startY="68"
+                android:endX="156"
+                android:endY="132"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#F59E0B" />
+                <item android:offset="1.0" android:color="#FDE047" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Arrow 2 Head (Facing Right) -->
+    <path
+        android:pathData="M 174,132 L 152,118 L 152,146 Z"
+        android:fillColor="#FDE047" />
+
+    <!-- ARROW 3: Neon Purple / Fuchsia Center Arrow -->
+    <path
+        android:pathData="M 100,100 L 100,148 L 76,148"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="100"
+                android:startY="100"
+                android:endX="76"
+                android:endY="148"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#C084FC" />
+                <item android:offset="1.0" android:color="#F43F5E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Arrow 3 Head (Facing Left) -->
+    <path
+        android:pathData="M 60,148 L 78,136 L 78,160 Z"
+        android:fillColor="#F43F5E" />
+
+    <!-- Center Pulse Energy Ring -->
+    <path
+        android:pathData="M 100,100 A 7,7 0 1 1 100,86 A 7,7 0 1 1 100,100 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

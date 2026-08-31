@@ -1,0 +1,6 @@
+{
+  "name": "ArrowFlow",
+  "description": "Tap away directional arrows, find the free path, and solve 250 handcrafted escape-the-grid puzzles with satisfying audio and effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
